@@ -3395,7 +3395,7 @@
     "href": "primero/diapositivas/07-visualizacion.html#objetivos-de-la-visualización",
     "title": "Visualización de datos",
     "section": "Objetivos de la visualización",
-    "text": "Objetivos de la visualización\n  \n\nAnálisis exploratorio: descubrir y describir patrones en los datos (parte del Análisis Exploratorio de Datos - EDA)\n\n\n\nPresentación y comunicación: capacidad de transmitir el mensaje de forma clara y atractiva."
+    "text": "Objetivos de la visualización\n\n\nLa visualización de datos es la rama del diseño de información que consiste en transformar datos en diagramas, gráficos, mapas, etc.\n\n\nAnálisis exploratorio: descubrir y describir patrones en los datos (parte del Análisis Exploratorio de Datos - EDA)\n\n\n\nPresentación y comunicación: capacidad de transmitir el mensaje de forma clara y atractiva."
   },
   {
     "objectID": "primero/diapositivas/07-visualizacion.html#señales-visuales",
@@ -3612,7 +3612,7 @@
     "href": "primero/diapositivas/07-visualizacion.html#exportar-gráficos-de-ggplot2",
     "title": "Visualización de datos",
     "section": "Exportar gráficos de ggplot2",
-    "text": "Exportar gráficos de ggplot2\n\nDesde el panel Plot de RStudio\nEn formatos conocidos como JPG, PNG, PDF, etc\nMayor control con la función ggsave()\n\n\nggsave(filename,               # nombre del archivo\n  plot = last_plot(),          # nombre del objeto gráfico\n  device = NULL,               # formato de salida \"jpeg\", \"png\", \"tiff\", \"pdf\", etc\n  width = NA,                  # ancho en unidades de units\n  height = NA,                 # alto en unidades de units\n  units = c(\"in\", \"cm\", \"mm\"), # unidades de medidas\n  dpi = 300)                   # resolución de salida en dpi"
+    "text": "Exportar gráficos de ggplot2\n\n\nDesde el panel Plot de RStudio\nEn formatos conocidos como JPG, PNG, PDF, etc\nMayor control con la función ggsave()\n\n\nggsave(filename,               # nombre del archivo\n  plot = last_plot(),          # nombre del objeto gráfico\n  device = NULL,               # formato de salida \"jpeg\", \"png\", \"tiff\", \"pdf\", etc\n  width = NA,                  # ancho en unidades de units\n  height = NA,                 # alto en unidades de units\n  units = c(\"in\", \"cm\", \"mm\"), # unidades de medidas\n  dpi = 300)                   # resolución de salida en dpi"
   },
   {
     "objectID": "primero/diapositivas/07-visualizacion.html#gráficos-que-no-hacen-lo-que-quiero",
@@ -4708,5 +4708,201 @@
     "title": "Operaciones múltiples, resúmenes, inferencia y bucles",
     "section": "Ejemplo con walk()",
     "text": "Ejemplo con walk()\n\n\nwalk(list.files(\"subcarpeta\", \n                pattern = \"\\\\.R$\", \n                full.names = TRUE), \n     source)\n\n# script1.R\n# script2.R\n# script3.R\n# script4.R\n# ..."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#por-qué-visualizamos",
+    "href": "primero/diapositivas/07-visualizacion.html#por-qué-visualizamos",
+    "title": "Visualización de datos",
+    "section": "Por qué visualizamos?",
+    "text": "Por qué visualizamos?\n\nVisualizamos porque los sentidos y el cerebro humanos evolucionaron para detectar patrones rápidamente y excepciones de esos patrones."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#codificación-de-datos",
+    "href": "primero/diapositivas/07-visualizacion.html#codificación-de-datos",
+    "title": "Visualización de datos",
+    "section": "Codificación de datos",
+    "text": "Codificación de datos\n\nLa visualización de datos consiste en asignar datos a atributos de objetos, comúnmente formas abstractas llamadas “marcas” o “formas”.\nEstos atributos que varían en relación con los datos se denominan “canales visuales”.\n\n*Extraído de https://openvisualizationacademy.org/"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#esquema-gráfico-ggplot2-1",
+    "href": "primero/diapositivas/07-visualizacion.html#esquema-gráfico-ggplot2-1",
+    "title": "Visualización de datos",
+    "section": "Esquema gráfico ggplot2",
+    "text": "Esquema gráfico ggplot2\n\n\nLa estructura siempre comienza con la función ggplot()\nLas capas se componen con funciones del paquete o compatibles con el paquete (todas finalizan en () y deben/pueden contener argumentos)\nEstas capas se unen con el signo + (es similar a las tuberías vistas)\nHay muchos tipos de gráficos y cada uno tiene muchas opciones/detalles. Aunque algunas tareas son extremadamente comunes para todos."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#dataviz",
+    "href": "primero/diapositivas/07-visualizacion.html#dataviz",
+    "title": "Visualización de datos",
+    "section": "Dataviz",
+    "text": "Dataviz\n\nhttps://www.data-to-viz.com/"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#ingeniería-inversa",
+    "href": "primero/diapositivas/07-visualizacion.html#ingeniería-inversa",
+    "title": "Visualización de datos",
+    "section": "Ingeniería inversa",
+    "text": "Ingeniería inversa\n\nPensemos en partir del objetivo deseado, es decir un tipo de gráfico que ya existe, o un bosquejo de lo imaginado garabateado en un papel. Aquí juega la intención de lo que se quiere comunicar y la audiencia a la que va dirigido.\nEl segundo paso es determinar cuales son las variables necesarias para construir ese gráfico y donde se mapean.\nEl tercer paso es trabajar con los datos y transformarlos, si es necesario, para que estén preparados para graficar.\nEl cuarto es el nucleo gráfico basico.\nY el ultimo paso sería la personalización estética (solo si es para comunicar)."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos",
+    "href": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos",
+    "title": "Visualización de datos",
+    "section": "Ejemplo de gráficos objetivos",
+    "text": "Ejemplo de gráficos objetivos"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-1",
+    "href": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-1",
+    "title": "Visualización de datos",
+    "section": "Ejemplo de gráficos objetivos",
+    "text": "Ejemplo de gráficos objetivos"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-2",
+    "href": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-2",
+    "title": "Visualización de datos",
+    "section": "Ejemplo de gráficos objetivos",
+    "text": "Ejemplo de gráficos objetivos"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-3",
+    "href": "primero/diapositivas/07-visualizacion.html#ejemplo-de-gráficos-objetivos-3",
+    "title": "Visualización de datos",
+    "section": "Ejemplo de gráficos objetivos",
+    "text": "Ejemplo de gráficos objetivos"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#mapeos-globales-y-locales",
+    "href": "primero/diapositivas/07-visualizacion.html#mapeos-globales-y-locales",
+    "title": "Visualización de datos",
+    "section": "Mapeos globales y locales",
+    "text": "Mapeos globales y locales\nSi los mapeos se determinan dentro del aes() incluido en el ggplot() principal, son llamados globales y rigen para todos los elementos geométricos del gráfico.\nSi los mapeos se definen solo dentro del aes() de una geometría, solo rigen exclusivamente en ese elemento del gráfico."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estéticas-más-usadas",
+    "href": "primero/diapositivas/07-visualizacion.html#estéticas-más-usadas",
+    "title": "Visualización de datos",
+    "section": "Estéticas más usadas",
+    "text": "Estéticas más usadas"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#geometrías-clásicas",
+    "href": "primero/diapositivas/07-visualizacion.html#geometrías-clásicas",
+    "title": "Visualización de datos",
+    "section": "Geometrías clásicas",
+    "text": "Geometrías clásicas"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#colores",
+    "href": "primero/diapositivas/07-visualizacion.html#colores",
+    "title": "Visualización de datos",
+    "section": "Colores",
+    "text": "Colores\n\nSe puede usar colores bajo el argumento color para geometrías de puntos, líneas y contornos y fill para rellenos de polígonos. Existen varias formas de especificarlos (mostramos los tres mas comunes):\n\nNombre: el lenguaje tiene 657 colores con nombres bajo la función colors(). Estos van encerrados entre comillas y RStudio los detecta mostrando una previsualización del color elegido. (ej: “maroon”)\nCódigo hexadecimal: “códigos” para la cantidad de luz roja, verde y azul. (ej: “#B0E0E6”). Paleta de 16.777.216 colores posibles.\nRGB: clásica mezcla de luces roja, verde y azul. (ej: rgb(176, 224, 230, maxColorValue = 255))"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#formas-shapes",
+    "href": "primero/diapositivas/07-visualizacion.html#formas-shapes",
+    "title": "Visualización de datos",
+    "section": "Formas (shapes)",
+    "text": "Formas (shapes)\n\nEn el caso del elemento geométrico punto hay disponibles una serie de formas (shape) bajo estos código numéricos."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#tamaño-y-transparencia",
+    "href": "primero/diapositivas/07-visualizacion.html#tamaño-y-transparencia",
+    "title": "Visualización de datos",
+    "section": "Tamaño y transparencia",
+    "text": "Tamaño y transparencia\n\nOtras dos propiedades visuales son el tamaño (size o linewidth) y la transparencia u opacidad (según desde donde se lo mire) llamada alpha.\nEsta propiedad tiene valores de 0 a 1, 0 es todo transparente (no se visualiza) y 1 es todo opaco (no tiene transparencia)"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#facetas",
+    "href": "primero/diapositivas/07-visualizacion.html#facetas",
+    "title": "Visualización de datos",
+    "section": "Facetas",
+    "text": "Facetas\n\nLas facetas son una técnica de visualización que divide un conjunto de datos en subconjuntos y representa cada uno en un panel independiente.\nLas funciones posibles son facet_wrap() (secuencia unidimensional) y facet_grid() (matriz bidimensional)."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#coordenadas",
+    "href": "primero/diapositivas/07-visualizacion.html#coordenadas",
+    "title": "Visualización de datos",
+    "section": "Coordenadas",
+    "text": "Coordenadas\n\nLas coordenadas definen el sistema de representación del gráfico. coord_polar() permite pasar de coordenadas cartesianas a polares para crear gráficos de sectores."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#temas",
+    "href": "primero/diapositivas/07-visualizacion.html#temas",
+    "title": "Visualización de datos",
+    "section": "Temas",
+    "text": "Temas\nLos temas con la función theme(), permiten personalizar la apariencia no relacionada con los datos, modificando elementos como títulos, ejes, leyendas, fuentes, colores y márgenes del gráfico. (apariencia estética)\nggplot2 incluye temas predefinidos como:\n\n\n\n\n\n\n\nTema\nCaracterística\n\n\n\n\ntheme_gray()\nTema predeterminado de ggplot2.\n\n\ntheme_bw()\nFondo blanco, útil para publicaciones.\n\n\ntheme_minimal()\nDiseño limpio con pocos elementos visuales.\n\n\ntheme_classic()\nSimilar a gráficos tradicionales, sin cuadrícula.\n\n\ntheme_light()\nCuadrícula suave y aspecto moderno.\n\n\ntheme_void()\nElimina todos los elementos del gráfico."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\n\nTítulo (obligatorio)\nDebe responder, en la medida de lo posible a tiempo + lugar + persona:\n\n¿Qué variable se muestra?\n¿En quiénes?\n¿Dónde?\n¿Cuándo?\n\nEjemplos:\nIncidencia de dengue por provincia. Argentina, 2025.\nDistribución de edades de pacientes internados por COVID-19. Hospital X, marzo-junio de 2021."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-1",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-1",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\n\nEjes correctamente identificados (obligatorio)\nLos ejes deben indicar:\n\nVariable\nUnidad de medida (escala)\n\nEjemplos:\nEje Y: Tasa de incidencia (por 100.000 habitantes)\nEje X: Semana epidemiológica\nLas escalas deben tener intervalos regulares, origen en cero cuando corresponda y evitar escalas truncadas que exageren diferencias."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-2",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-2",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\n\nLeyenda  (si es necesaria)\nCuando existen:\n\nmúltiples grupos,\ncolores,\nsímbolos,\nlíneas.\n\nNo es necesaria si los grupos pueden etiquetarse directamente."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-3",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-3",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\nSubtítulo (recomendable)\nPermite agregar detalles metodológicos.\nEjemplo: Casos confirmados por laboratorio notificados al SNVS 2.0.\nPie de gráfico (recomendable)\nContiene información que no conviene poner en el título.\nPuede incluir:\n\nFuente de datos.\nDefiniciones operativas.\nAclaraciones metodológicas / abreviaturas.\n\nEjemplo: Fuente: Sistema Nacional de Vigilancia de la Salud (SNVS 2.0). Datos preliminares al 15/05/2026."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-4",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-4",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\n\nTamaño muestral (n) (obligatorio en algunos casos)\nEspecialmente importante en: histogramas, boxplots, comparaciones de grupos, gráficos de encuestas.\nEjemplo: n = 235 pacientes.\n\nFecha de actualización (recomendable)\nMuy útil en vigilancia epidemiológica.\nEjemplo: Actualizado al 20/06/2026."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-5",
+    "href": "primero/diapositivas/07-visualizacion.html#estructura-de-gráficos-pensados-para-comunicar-5",
+    "title": "Visualización de datos",
+    "section": "Estructura de gráficos pensados para comunicar",
+    "text": "Estructura de gráficos pensados para comunicar\n\nElementos opcionales según el objetivo\nIntervalos de confianza: Cuando se comunican estimaciones.\nEjemplos: prevalencias, incidencias, odds ratios, medias poblacionales.\nValores exactos: Sobre barras o puntos.\nÚtil cuando: *hay pocas categorías, interesa la precisión.**\nAnotaciones o llamados de atención: Para resaltar eventos importantes.\nEjemplo: Inicio de campaña de vacunación.\nLíneas de referencia: Muy utilizadas en vigilancia:\nEjemplo: promedio histórico, percentil 90, umbral epidémico, meta programática.\nOtros: Logotipos institucionales (en contextos formales)."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#paquete-patchwork",
+    "href": "primero/diapositivas/07-visualizacion.html#paquete-patchwork",
+    "title": "Visualización de datos",
+    "section": "Paquete patchwork",
+    "text": "Paquete patchwork\nPatchwork es un paquete diseñado para combinar múltiples gráficos de ggplot2 de forma simple y declarativa.\nPermite organizar gráficos en filas, columnas o diseños más complejos utilizando operadores matemáticos.\nEs especialmente útil para crear paneles comparativos, figuras para publicaciones científicas y tableros de visualización."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#paquete-patchwork-1",
+    "href": "primero/diapositivas/07-visualizacion.html#paquete-patchwork-1",
+    "title": "Visualización de datos",
+    "section": "Paquete patchwork",
+    "text": "Paquete patchwork\nOperadores principales\n+ : combina gráficos.\n| : organiza gráficos en una fila.\n/ : organiza gráficos en una columna.\nplot_layout() : controla el número de filas, columnas y proporciones.\nplot_annotation() : agrega títulos, subtítulos y notas al conjunto de gráficos.\n\n\n(g1 | g2) +\n  plot_annotation(\n    title = \"Ttiulo del grafico compuesto\",\n    subtitle = \"Subtitlo\"\n  )\n\nhttps://patchwork.data-imaginist.com/index.html"
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#extensiones-del-ggplot2",
+    "href": "primero/diapositivas/07-visualizacion.html#extensiones-del-ggplot2",
+    "title": "Visualización de datos",
+    "section": "Extensiones del ggplot2",
+    "text": "Extensiones del ggplot2\nggplot2 cuenta con un amplio ecosistema de paquetes complementarios que amplían sus capacidades de visualización.\nEstas extensiones permiten incorporar nuevos tipos de gráficos, etiquetas avanzadas, escalas de colores, composiciones multipanel, animaciones e interactividad, manteniendo la misma filosofía basada en capas (Grammar of Graphics).\nAlgunas extensiones populares:\nggrepel: mejora la ubicación de etiquetas evitando superposiciones.\nggthemes: incorpora temas y estilos predefinidos.\nggridges: crea gráficos de densidad superpuestos (ridgeline plots).\nplotly: transforma gráficos estáticos en visualizaciones interactivas.\ngganimate: genera animaciones a partir de gráficos de ggplot2."
+  },
+  {
+    "objectID": "primero/diapositivas/07-visualizacion.html#esquema-ggplot2",
+    "href": "primero/diapositivas/07-visualizacion.html#esquema-ggplot2",
+    "title": "Visualización de datos",
+    "section": "Esquema ggplot2",
+    "text": "Esquema ggplot2"
   }
 ]

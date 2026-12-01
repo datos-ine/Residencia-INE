@@ -715,7 +715,7 @@ Se aplica luego de un `if()` si queremos ejecutar acciones a partir de la negaci
 
 <br>
 
-![](images/01/for.png){fig-align="center" width="750"}
+![](img/06/for.png){fig-align="center" width="750"}
 
 ## Función `for()` {.title-top}
 
@@ -742,7 +742,7 @@ La variable `i` se utiliza en el cuerpo del `for()` para recorrer índices de ob
 
 ## Función `while()` {.title-top}
 
-![](images/01/while.png){fig-align="center" width="750"}
+![](img/06/while.png){fig-align="center" width="750"}
 
 ## Función `while()` {.title-top}
 
@@ -783,7 +783,7 @@ Paquete con herramientas que buscan remplazar las formas tradicionales de bucles
 
 <br>
 
-![](images/01/map.png){fig-align="center" width="1100"}
+![](img/06/map.png){fig-align="center" width="1100"}
 
 ## Familia `map()`  {.title-top}
 
